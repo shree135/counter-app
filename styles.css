@@ -1,0 +1,16 @@
+body{
+    background-image: url("https://images.pexels.com/photos/18373954/pexels-photo-18373954/free-photo-of-empty-bench-on-railway-station-in-mountains-landscape.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1");
+    background-size: cover;
+    text-align: center;
+}
+button{
+    background-color: violet;
+    font-size: 20px;
+    border-radius: 30px;
+    padding: 4px 20px;
+}
+p{
+    font-weight: bolder;
+    font-size: 20px;
+    text-shadow: 0 0 2px black;
+}
